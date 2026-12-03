@@ -1,0 +1,105 @@
+{
+  "disponibilidad": {
+    "Nodo único (sin réplica)": {
+      "escritura": 0.9939363679604262,
+      "lectura": 0.9939363679604262,
+      "downtime_escritura_min_anio": 3187.045000000005
+    },
+    "Replica set 3 nodos, 1 zona": {
+      "escritura": 0.9994639148909183,
+      "lectura": 0.9995322773972604,
+      "downtime_escritura_min_anio": 281.7663333333163
+    },
+    "Replica set 3 nodos, 3 zonas": {
+      "escritura": 0.9998685806697108,
+      "lectura": 1.0,
+      "downtime_escritura_min_anio": 69.0739999999777
+    },
+    "Replica set 5 nodos, 3 zonas": {
+      "escritura": 0.9999782279299848,
+      "lectura": 1.0,
+      "downtime_escritura_min_anio": 11.44339999998456
+    }
+  },
+  "shards": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "latencia_p99": {
+    "hashed": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      10.512297297957472,
+      9.992732679503336,
+      9.992910139916107,
+      9.912877389159263,
+      9.890319824810506,
+      9.89653868301527
+    ],
+    "categoria": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "desbalance": {
+    "hashed": [
+      1.000292,
+      1.001838,
+      1.001372,
+      1.003195,
+      1.002018,
+      1.0050109999999999,
+      1.005024,
+      1.003356,
+      1.00557,
+      1.004047,
+      1.0037040000000002
+    ],
+    "categoria": [
+      1.0000089537927472,
+      1.0000302254378903,
+      1.0875405680764578,
+      1.3594257100955722,
+      1.6313108521146868,
+      1.9031959941338012,
+      2.1750811361529157,
+      2.44696627817203,
+      2.7188514201911445,
+      2.9907365622102593,
+      3.2626217042293737
+    ]
+  },
+  "supuestos": {
+    "MTBF_nodo_h": 720,
+    "MTTR_nodo_h": 4,
+    "MTBF_zona_h": 4380,
+    "MTTR_zona_h": 2,
+    "eleccion_s": 12,
+    "pico_ops_s": 150000,
+    "lecturas": 0.85,
+    "hilos": 16,
+    "servicio_ms": 1.5,
+    "overhead_ms": 3.0
+  }
+}
